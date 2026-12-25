@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <div id="sites"></div>
+    <form id="add">
+      <input name="name" placeholder="Name" aria-label="Name" required>
+      <input name="url" placeholder="https://example.com/search?q=%s" aria-label="Search URL" required pattern="https?://.*%s.*" title="Must start with http(s):// and contain %s where the search text goes">
+      <button>Add</button>
+    </form>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

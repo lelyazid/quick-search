@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Search",
+  "version": "0.1.0",
+  "description": "Select text, right-click, and search for it on various sites.",
+  "icons": {
+    "128": "icons/128.png"
+  },
+  "permissions": ["contextMenus", "storage"],
+  "minimum_chrome_version": "123",
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["background.js"],
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "options.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{b5126ef1-fd3a-49b9-a205-f7b3207d8542}",
+      "strict_min_version": "121.0"
+    }
+  }
+}
